@@ -347,7 +347,7 @@ c31a2e78 fix: wrap generated Go fory options
 
 ## Pull Request
 
-**PR Link:** https://github.com/apache/fory/pull/YOUR_PR_NUMBER_HERE
+**PR Link:** https://github.com/apache/fory/pull/3799
 
 **PR Description:**
 This PR improves generated code formatting in the Apache Fory compiler by wrapping long generated lines across the Java, Go, Python, Rust, and C++ generators. The fix focuses on the reproducible long-line formatting part of issue #3233 while avoiding a generic line wrapper that could break language-specific syntax.
