@@ -347,16 +347,21 @@ c31a2e78 fix: wrap generated Go fory options
 
 ## Pull Request
 
-**PR Link:** *To be completed in Phase IV.*
+**PR Link:** https://github.com/apache/fory/pull/YOUR_PR_NUMBER_HERE
 
 **PR Description:**
-*To be completed in Phase IV.*
+This PR improves generated code formatting in the Apache Fory compiler by wrapping long generated lines across the Java, Go, Python, Rust, and C++ generators. The fix focuses on the reproducible long-line formatting part of issue #3233 while avoiding a generic line wrapper that could break language-specific syntax.
 
 **Maintainer Feedback:**
 
-* *To be completed after PR review.*
+* PR opened as a draft while I clarified the AI review checklist requirement.
+* I asked about the missing `.claude/skills/fory-code-review/SKILL.md` file referenced by the PR template because it was not present on `upstream/main`.
+* GitHub Actions initially failed because the PR title did not follow the required Conventional Commit format.
+* I updated the PR title to `fix(compiler): wrap long generated lines`.
+* All four GitHub checks are now passing.
+* Current next step is waiting for maintainer review.
 
-**Status:** Not opened yet.
+**Status:** Awaiting review.
 
 ---
 
